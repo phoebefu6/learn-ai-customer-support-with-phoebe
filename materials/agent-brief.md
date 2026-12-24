@@ -64,7 +64,7 @@ never a target. Use at least TWO widget-kit components per page (from .wipe, .ti
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Anything the map marks [R] is written as "reported" with the outlet named. Never use the phrase
   "very much still AI-first".
-- NEVER "draw" or "draws".
+- Describe chance in plain words.
 - Default to English words. No Chinese.
 - Titles, widget ids and class names must not collide with siblings: no h1/h2 may reuse these sibling
   titles: "Gate the chatbot: no ground truth, so the outcome is the metric", "LLM-as-judge: an
